@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Programming",
+    "rating": 4.4,
+    "available": 5,
+    "total": 5,
+    "icon": "📘",
+    "description": "A handbook of practical techniques for writing readable, maintainable code."
+  },
+  {
+    "id": 2,
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "category": "Programming",
+    "rating": 4.3,
+    "available": 4,
+    "total": 4,
+    "icon": "📗",
+    "description": "A comprehensive reference covering sorting, graphs, dynamic programming and more."
+  },
+  {
+    "id": 3,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt, David Thomas",
+    "category": "Programming",
+    "rating": 4.5,
+    "available": 3,
+    "total": 3,
+    "icon": "📙",
+    "description": "Practical advice for becoming a more effective and adaptable programmer."
+  },
+  {
+    "id": 4,
+    "title": "Operating System Concepts",
+    "author": "Silberschatz, Galvin, Gagne",
+    "category": "Programming",
+    "rating": 4.1,
+    "available": 6,
+    "total": 6,
+    "icon": "📕",
+    "description": "Core operating system ideas: processes, memory, file systems and security."
+  },
+  {
+    "id": 5,
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "category": "Science",
+    "rating": 4.2,
+    "available": 4,
+    "total": 4,
+    "icon": "🌌",
+    "description": "An accessible tour of black holes, the Big Bang and the nature of time."
+  },
+  {
+    "id": 6,
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "category": "Science",
+    "rating": 4.5,
+    "available": 1,
+    "total": 3,
+    "icon": "🔭",
+    "description": "A journey through the universe and the history of scientific discovery."
+  },
+  {
+    "id": 7,
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "category": "Science",
+    "rating": 4.1,
+    "available": 0,
+    "total": 2,
+    "icon": "🧬",
+    "description": "A gene-centred view of evolution that changed how we talk about biology."
+  },
+  {
+    "id": 8,
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "Fiction",
+    "rating": 4.4,
+    "available": 5,
+    "total": 5,
+    "icon": "👁️",
+    "description": "A dystopian novel about surveillance, control and the power of language."
+  },
+  {
+    "id": 9,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "category": "Fiction",
+    "rating": 4.5,
+    "available": 4,
+    "total": 4,
+    "icon": "🕊️",
+    "description": "A story of justice and childhood in the American South."
+  },
+  {
+    "id": 10,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "category": "Fiction",
+    "rating": 3.9,
+    "available": 3,
+    "total": 3,
+    "icon": "✨",
+    "description": "A shepherd's journey to find a treasure and his personal legend."
+  },
+  {
+    "id": 11,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "rating": 4.4,
+    "available": 4,
+    "total": 4,
+    "icon": "🏛️",
+    "description": "A brief history of humankind, from early humans to the modern world."
+  },
+  {
+    "id": 12,
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "category": "History",
+    "rating": 4,
+    "available": 2,
+    "total": 2,
+    "icon": "🗺️",
+    "description": "Explores why some societies came to dominate others across history."
+  }
+]

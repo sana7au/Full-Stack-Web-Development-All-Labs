@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Zain Malik",
+    "email": "zain.malik@campus.edu",
+    "type": "Student",
+    "joinedAt": "2026-09-02"
+  },
+  {
+    "id": 3,
+    "name": "Hassan Raza",
+    "email": "hassan.raza@campus.edu",
+    "type": "Faculty",
+    "joinedAt": "2026-08-25"
+  },
+  {
+    "id": 4,
+    "name": "Noor Fatima",
+    "email": "noor.fatima@campus.edu",
+    "type": "Student",
+    "joinedAt": "2026-09-10"
+  },
+  {
+    "id": 5,
+    "name": "sana",
+    "email": "sana@google.com",
+    "type": "Staff",
+    "joinedAt": "2026-11-28"
+  }
+]

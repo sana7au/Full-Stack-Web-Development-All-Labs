@@ -1,0 +1,133 @@
+[
+  {
+    "id": 1000,
+    "member": {
+      "id": 2,
+      "name": "Areeba Tariq"
+    },
+    "books": [
+      {
+        "id": 11,
+        "title": "Sapiens",
+        "icon": "🏛️"
+      }
+    ],
+    "issuedAt": "2026-11-10T09:00:00.000Z",
+    "dueDate": "2026-11-24T09:00:00.000Z",
+    "returnedAt": "2026-11-22T11:30:00.000Z",
+    "status": "Returned"
+  },
+  {
+    "id": 1001,
+    "member": {
+      "id": 1,
+      "name": "Zain Malik"
+    },
+    "books": [
+      {
+        "id": 6,
+        "title": "Cosmos",
+        "icon": "🔭"
+      },
+      {
+        "id": 12,
+        "title": "Guns, Germs, and Steel",
+        "icon": "🗺️"
+      }
+    ],
+    "issuedAt": "2026-11-20T10:15:00.000Z",
+    "dueDate": "2026-12-04T10:15:00.000Z",
+    "returnedAt": "2026-11-28T14:25:26.327Z",
+    "status": "Returned"
+  },
+  {
+    "id": 1002,
+    "member": {
+      "id": 3,
+      "name": "Hassan Raza"
+    },
+    "books": [
+      {
+        "id": 1,
+        "title": "Clean Code",
+        "icon": "📘"
+      }
+    ],
+    "issuedAt": "2026-11-05T14:00:00.000Z",
+    "dueDate": "2026-11-19T14:00:00.000Z",
+    "returnedAt": "2026-11-28T14:23:10.747Z",
+    "status": "Returned"
+  },
+  {
+    "id": 1003,
+    "member": {
+      "id": 1,
+      "name": "Zain Malik"
+    },
+    "books": [
+      {
+        "id": 6,
+        "title": "Cosmos",
+        "icon": "🔭"
+      }
+    ],
+    "issuedAt": "2026-11-28T14:22:58.587Z",
+    "dueDate": "2026-12-05T14:22:58.587Z",
+    "returnedAt": null,
+    "status": "Issued"
+  },
+  {
+    "id": 1004,
+    "member": {
+      "id": 3,
+      "name": "Hassan Raza"
+    },
+    "books": [
+      {
+        "id": 6,
+        "title": "Cosmos",
+        "icon": "🔭"
+      }
+    ],
+    "issuedAt": "2026-11-28T14:25:20.915Z",
+    "dueDate": "2026-12-19T14:25:20.915Z",
+    "returnedAt": null,
+    "status": "Issued"
+  },
+  {
+    "id": 1005,
+    "member": {
+      "id": 3,
+      "name": "Hassan Raza"
+    },
+    "books": [
+      {
+        "id": 7,
+        "title": "The Selfish Gene",
+        "icon": "🧬"
+      }
+    ],
+    "issuedAt": "2026-11-28T14:26:10.784Z",
+    "dueDate": "2026-12-19T14:26:10.784Z",
+    "returnedAt": null,
+    "status": "Issued"
+  },
+  {
+    "id": 1006,
+    "member": {
+      "id": 5,
+      "name": "sana"
+    },
+    "books": [
+      {
+        "id": 7,
+        "title": "The Selfish Gene",
+        "icon": "🧬"
+      }
+    ],
+    "issuedAt": "2026-11-28T14:26:25.135Z",
+    "dueDate": "2026-12-19T14:26:25.135Z",
+    "returnedAt": null,
+    "status": "Issued"
+  }
+]
